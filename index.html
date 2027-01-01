@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What happens when you give an AI department a business problem? — A YEG Live field report</title>
-<meta name="description" content="Over the Christmas holidays, an AI department of repurposed equipment was given a business problem its owner had spent thirteen years solving. The field report: three competing design directions, a commercial model, an order-bias discovery, and the acceptance test that exposed the rot.">
+<meta name="description" content="Over the Christmas holidays, an AI department of repurposed equipment was given a business problem its owner had spent thirteen years solving. The field report: three competing design directions, a commercial model, an order comparison, and the acceptance test that exposed the rot.">
 <meta name="robots" content="noindex,nofollow">
 <link rel="stylesheet" href="assets/pub.css">
 </head>
@@ -46,23 +46,20 @@
   </div>
 
   <h2 class="sect">The short version</h2>
-  <p class="secnote">Six months of Edmonton nightlife, compressed</p>
+  <p class="secnote">From twelve archived pages to a working prototype</p>
 
   <div class="col" style="padding:0">
     <p style="margin-bottom:18px">YEG Live was an Edmonton entertainment discovery and
     ticketing business — a directory wired to a till. The 2019 version of it was, in the
     assessment this project eventually reached, <em>a database front-end with a ticketing
     till</em>: structured metadata, honest directory ethics, an ETIX phone line and kiosk
-    network, and a discovery layer that was, literally, blank — the homepage imagery had
-    never survived the archive.</p>
+    network. The first archive capture had 45 broken images on the homepage. We recovered some of the missing artwork from an old server.</p>
     <p style="margin-bottom:18px">The reimagining ran as a staged project with a living
     record: a recovered historical study, a sizzle laboratory of fifteen experimental
     concepts, three fully-built competing design directions put through a structured
     comparison, a commercial model of 32 events under three business objectives, a
     seven-page customer experience, and an internal back-office dashboard that makes the
-    internal arguments visible. Along the way the department discovered a real bias in
-    how AI judges evaluate designs, and then hired an independent acceptance test — which
-    found the rot that confident prose had been covering.</p>
+    internal arguments visible. When we reversed the order of the designs, the reviewer changed its pick. And when we tried buying three tickets, the demo quoted us for two.</p>
     <p style="margin-bottom:18px">This is the field report: what was built, what was
     argued, what broke, and what the numbers say afterwards. <a href="investigation.html">Read the full investigation →</a></p>
   </div>
@@ -95,12 +92,12 @@
     <figure>
       <span class="stamp before">Before</span>
       <img src="img/checkout-before.png" alt="Checkout page before acceptance: competing package and quantity calculations">
-      <figcaption><b>Checkout, before.</b> Three competing calculations — tier cards, summary and confirmation each did their own arithmetic. One quote for three tickets read $8,800 against a correct $133.00.</figcaption>
+      <figcaption><b>Checkout, before.</b> The two tickets shown here cost $88. Select three and the old checkout still quoted $88. It left the third $45 ticket off the total.</figcaption>
     </figure>
     <figure>
       <span class="stamp after">After</span>
       <img src="img/checkout-after.png" alt="Checkout page after acceptance: one integer-cent quote engine shared by every surface">
-      <figcaption><b>Checkout, after.</b> One quote in integer cents, shared by tier comparisons, the order, the confirmation and the tests. 925 of 925 browser checks pass.</figcaption>
+      <figcaption><b>Checkout, after.</b> The same two tickets still cost $88. A third now brings the order to $133. We tested every party size from one to eight across all 32 events.</figcaption>
     </figure>
   </div>
 
@@ -111,11 +108,10 @@
     <p style="margin-bottom:16px"><strong style="font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--red-deep)">01 · The ship call that moved.</strong>
     When the three directions were compared by the intelligence colleague, the
     <em>winner</em> changed with presentation order — while the criterion-level analysis
-    stayed stable both times. A real, located bias, and a rule that came out of it.</p>
+    stayed stable both times. Two comparisons gave us a reason to question the verdict.</p>
     <p style="margin-bottom:16px"><strong style="font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--red-deep)">02 · Acceptance found the rot.</strong>
     Independent testing — an expectations calculator written from the pricing rules alone —
-    reproduced 400+ failing journey checks before a single fix was applied. The repairs
-    targeted shared causes, not symptoms.</p>
+    helped expose pricing errors. The first browser run failed 587 of 921 checks, several of which reflected the same underlying defect.</p>
     <p style="margin-bottom:16px"><strong style="font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--red-deep)">03 · Revenue is not profit.</strong>
     The same 32 events rank differently under a revenue objective and a contribution
     objective. The dashboard lets you flip the objective and watch the board reorder —
@@ -132,7 +128,7 @@
       observations are wanted.</p>
     </div>
     <div class="cta">
-      <a class="btn red" href="#prototype">Explore the prototype</a>
+      <a class="btn red" href="https://cmartyniuk.github.io/yeglive-preview/">Explore the prototype</a>
       <a class="btn ghost" href="investigation.html">Read the investigation</a>
       <a class="btn ghost" href="#observations">Offer your observations</a>
     </div>
@@ -144,8 +140,7 @@
     which parts are hard. Some of what the department built, I would have built differently;
     some of it I would not have thought of at all. If you ran a box office, a venue, a
     promoter’s desk or a discovery product — or if you simply have opinions about Edmonton
-    evenings — <a href="mailto:chris@example.com">I would genuinely like to hear what you
-    see</a>, including the unflattering version.</p>
+    evenings — please reply to the person who sent you this page or leave a comment on the post. I’d especially like to hear what we missed.</p>
   </div>
 </div>
 

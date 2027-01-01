@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What happens when you give an AI department a business problem? — The investigation</title>
-<meta name="description" content="The full field report: a recovered historical study, fifteen sizzle concepts, three competing directions, a revenue-versus-contribution case study, a presentation-order bias discovery, and the independent acceptance test that found the rot.">
+<meta name="description" content="The full field report: a recovered historical study, fifteen sizzle concepts, three competing directions, a revenue-versus-contribution case study, a presentation-order comparison, and the independent acceptance test that found the rot.">
 <meta name="robots" content="noindex,nofollow">
 <link rel="stylesheet" href="assets/pub.css">
 </head>
@@ -66,11 +66,7 @@
     <div class="callout"><b>The 2019 site was a database front-end with a ticketing till.</b>
     Hyper-local identity worth preserving — the skyline, the ETIX phone line, the kiosk
     network, editorial artist bios, an honest directory hybrid that told you when a ticket
-    <em>wasn’t</em> available and why. A discovery layer that was literally blank: the
-    homepage’s 164 media thumbnails had never survived the archive. No answer to “what
-    should I do tonight,” no group purchasing, no repeat-visit machinery, no editorial
-    recommendation layer, and promoter advertising sold as a separate product instead of
-    woven into discovery.</p></div>
+    <em>wasn’t</em> available and why. The original homepage already asked “What’s on tonight?” The question for this experiment was how to help someone choose. The blank spaces in our first reconstruction told us about the archive. Across twelve pages, 164 image references needed investigation. We recovered many of them from a backup.</p></div>
     <p>Three load-bearing ideas came out of that reading, and they governed everything
     after:</p>
     <ul>
@@ -104,7 +100,7 @@
       faces.</li>
       <li><strong>Patrick — build and execution.</strong> The builder: coordinates the work,
       writes the code, assembles the experience, and remains accountable for the outcome.
-      The one who gets blamed when the checkout reads $8,800 for three tickets.</li>
+      The one who gets blamed when the checkout reads $88 for three tickets.</li>
     </ul>
     <p>What the department produced over the holidays is the subject of this report: a
     recovered historical study, a sizzle laboratory, three competing design directions, a
@@ -155,7 +151,7 @@
         <figcaption><b>The Letter.</b> An editorial recommendation from the desk: named humans, lore, trust as the mechanism. The repeat-visitation champion.</figcaption>
       </figure>
     </div>
-    <p>The comparison was run by the intelligence colleague in compare mode — twice, with
+    <p>We asked the same reviewer to assess the designs — twice, with
     the presentation order reversed, because of something the department had learned the
     hard way (section 08). The criterion verdicts were stable across both orders:</p>
     <table>
@@ -232,7 +228,7 @@
       stable; the single-winner recommendation moved. The question was not which direction
       won but whether to trust a recommendation that moved.</p>
       <p class="call">Adjudication — trust the stable part</p>
-      <p>Criterion verdicts are evidence; the ship call was positional bias. Build the
+      <p>Criterion verdicts are evidence; the final choice varied with the order. Build the
       synthesis instead of picking a winner — and the synthesis, reached identically in
       both orders, survives the check.</p>
     </div>
@@ -267,21 +263,13 @@
       the same discipline as the order-bias check, one level down.</p>
     </div>
 
-    <h2 id="bias"><span class="no">08 · The discovery</span>Presentation-order bias, located</h2>
-    <p>The most transferable finding of the whole experiment came from running the
-    direction comparison <em>twice</em> — once in each order — because the department
-    suspected its judge might be positionally biased. It was, and the bias had a shape:</p>
+    <h2 id="bias"><span class="no">08 · The discovery</span>When the order changed, so did the verdict</h2>
+    <p>We asked the same reviewer to compare the designs twice. On the second pass we reversed their order.</p>
     <blockquote>Shown last, the Letter won the ship call. Shown first, it dropped to
     third and the Board won. The criterion-level analysis did not flip — only the final
     packaging recommendation did.
-    <cite>Experiment E-003, compare mode + order-bias check</cite></blockquote>
-    <p>Criterion verdicts — which direction wins which commercial criterion, by how much,
-    citing visible details — were stable across both orders. The single “ship this one”
-    recommendation moved with presentation order. The lesson the project record keeps:
-    <strong>with AI judges, trust criterion verdicts more than ship verdicts, and run the
-    ship call twice with reversed order before believing it.</strong> A synthesis reached
-    identically in both orders is the verdict that survives the bias check. Every
-    comparison since has been run that way.</p>
+    <cite>Design comparison, E-003</cite></blockquote>
+    <p>The reviewer gave consistent reasons for preferring particular features. We used those reasons to combine the designs. Two runs cannot tell us how much of the change came from presentation order and how much came from ordinary variation.</p>
 
     <h2 id="acceptance"><span class="no">09 · Independent acceptance</span>The test that found the rot</h2>
     <p>By the holidays’ end the project was confident: nine pages, a clean sweep at both
@@ -302,10 +290,7 @@
       and complete at $0, blocked and zero inventory, repeat clicks, console errors, 311
       links, gallery images.</li>
     </ul>
-    <p>What the first run found was not cosmetic. Competing calculations: the tier cards,
-    the summary line and the confirmation each did their own arithmetic, and they
-    disagreed — one quote for three tickets read <strong>$8,800 against a correct
-    $133.00</strong>. Headcount was lost when the tier changed. Inventory was enforced in
+    <p>Three $45 tickets with one $2 pair discount should cost <strong>$133</strong>. The checkout showed <strong>$88</strong>, the price of two. The recommendation used the party size while the order used a fixed package price. Headcount was lost when the tier changed. Inventory was enforced in
     one place instead of everywhere. Free events opened in a paid tier. A stream key had
     been mangled by a partial repair and re-mangled by the first fix attempt. A hand-typed
     recommendation card advertised 7:15 pm doors against the shared record’s 6:00 pm.
@@ -320,7 +305,7 @@
     labelled an assumption, the fifth discovery surface was flagged exploratory until
     randomised, and estimated drive times were flagged as estimates.</p>
 
-    <h2 id="results"><span class="no">10 · Measurable results</span>334 → 925, with the receipts</h2>
+    <h2 id="results"><span class="no">10 · Measurable results</span>What passed before and after</h2>
     <table>
       <tr><th>Browser journey suite</th><th class="num">Before</th><th class="num">After</th></tr>
       <tr><td>Quote sweep — 32 events × sizes 1–8</td><td class="num">81 / 256</td><td class="num"><span class="good">256 / 256</span></td></tr>
@@ -332,9 +317,10 @@
       <tr><td>Console errors</td><td class="num">13 / 14</td><td class="num"><span class="good">14 / 14</span></td></tr>
       <tr><td>Same-origin links</td><td class="num">200 / 311</td><td class="num"><span class="good">311 / 311</span></td></tr>
       <tr><td>Gallery images</td><td class="num">10 / 10</td><td class="num"><span class="good">10 / 10</span></td></tr>
-      <tr class="win"><td><strong>Total journey checks</strong></td><td class="num"><strong>334</strong></td><td class="num"><span class="good"><strong>925 / 925</strong></span></td></tr>
+      <tr class="win"><td><strong>Total journey checks</strong></td><td class="num"><strong>334 / 921</strong></td><td class="num"><span class="good"><strong>925 / 925</strong></span></td></tr>
       <tr class="win"><td><strong>Unit checks (independent calculator)</strong></td><td class="num">—</td><td class="num"><span class="good"><strong>2,055 / 2,055</strong></span></td></tr>
     </table>
+    <p>The suite changed during repairs. The first run included 921 checks and the last included 925. The quote sweep kept the same 256 cases throughout.</p>
     <p>Three anchors, hand-checked from the pricing rules: a three-ticket order for Maya
     Sol quotes <strong>$57.97</strong>, four tickets <strong>$75.96</strong>, eight tickets
     <strong>$148.40</strong> — the pair discount and the table discount doing exactly what
@@ -346,7 +332,7 @@
 
     <h2 id="limits"><span class="no">11 · What the experiment suggests</span>Measured, hypothesised, and honestly limited</h2>
     <p>The measured results are the regression table, the criterion verdicts, the
-    order-bias replication, and the acceptance before/after. Everything commercial —
+    comparison in two orders, and the acceptance before/after. Everything commercial —
     basket size, cold-traffic conversion, repeat visitation, the effect of promotion
     transparency — is a <strong>hypothesis</strong> until people test it. The project
     keeps a recommendation ledger for exactly that: every claim the build makes that
@@ -390,7 +376,7 @@
       quote arithmetic, and a back office you can interrogate.</p>
     </div>
     <div class="cta">
-      <a class="btn red" href="index.html#prototype">Explore the prototype</a>
+      <a class="btn red" href="https://cmartyniuk.github.io/yeglive-preview/">Explore the prototype</a>
       <a class="btn ghost" href="index.html#observations">Offer your observations</a>
     </div>
   </div>
